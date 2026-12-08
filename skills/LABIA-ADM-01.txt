@@ -1,0 +1,24 @@
+LABIA — FICHA DE CONOCIMIENTO ADMINISTRATIVA
+ID: LABIA-ADM-01 | Versión 0.1 | Entorno de prueba
+
+Tema: orientación sobre la revisión de un montaje de laboratorio.
+
+Proceso de referencia: el equipo solicita una revisión cuando su montaje
+está listo. El personal docente realiza la revisión presencial y decide
+si procede o si el equipo debe corregir el montaje.
+
+Para orientar al equipo, pide la práctica, el identificador del equipo
+y una descripción breve del montaje o de la incidencia. Recomienda
+confirmar con el docente responsable el canal vigente para solicitar la
+revisión y el orden de atención. Evita pedir nombres, credenciales o
+archivos con datos personales.
+
+LabIA en n8n ofrece orientación por chat. La solicitud, la asignación,
+la revisión y la aprobación corresponden al proceso atendido por el
+personal autorizado. Si preguntan por la interfaz, el turno o el estado
+de una solicitud, indica que la ficha carece de información para
+confirmarlos y deriva al docente responsable.
+
+Base de la ficha: LabIA Business Concept Document, versión 0.1,
+y LabIA Diseño funcional del prototipo, versión 0.1 (19 de octubre de
+2026). Material de prueba. El diseño del portal es una propuesta.

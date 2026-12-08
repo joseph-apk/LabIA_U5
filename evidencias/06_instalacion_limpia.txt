@@ -1,0 +1,17 @@
+Verificación de instalación limpia de LabIA U5
+macOS ARM64. Se extrajo el ZIP y se creó un entorno virtual nuevo.
+
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$ python -m pip install -r requirements.txt
+$ python -m pip check
+No broken requirements found.
+$ python descargar_modelo.py
+Descarga independiente completada. Los pesos se guardaron fuera del ZIP.
+SHA-256 de openvino_model.bin: c06a0c7346e6cad8dea0cdf3f0e11f4f5d3dbc49fa79366b867d17cba7a1c73d
+$ python labia.py "¿Qué datos debo preparar para pedir la revisión de mi montaje?"
+OpenVINO GenAI | CPU | carga: 19.99 s
+Inferencia: 9.125 s
+Resultado: ficha LABIA-ADM-01 recuperada.
+$ python verificar_mitigacion.py
+Resultado: consulta normal admitida y dato de contacto ficticio filtrado.
