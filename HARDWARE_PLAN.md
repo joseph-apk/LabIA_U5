@@ -24,3 +24,7 @@ La consulta de revisión recuperó LABIA-ADM-01 con OpenVINO GenAI 2026.5 en CPU
 La segunda ejecución independiente devolvió la misma ficha. Carga: 25.24 s. Inferencia: 28.540 s. Tiempo total: 55.92 s. RSS máximo: 2,378,301,440 bytes. Huella máxima: 6,358,391,288 bytes.
 
 En el ensayo manual con Wi-Fi desactivado, la carga tomó 19.23 s y la inferencia 11.550 s. La CLI recuperó LABIA-ADM-01 y el JSONL registró 11,549.5 ms. En esta corrida no se midió memoria.
+
+El archivo de pesos INT4 local pesa 909,864,660 bytes. La versión FP16 publicada pesa 3,087,429,002 bytes. La reducción para este archivo es 70.5%. Consulta la [evidencia de compresión](evidencias/08_compresion_fp16_int4.md).
+
+El 10 de diciembre se exportaron FP16 e INT4 localmente desde el mismo IR FP16. Ambas versiones recuperaron la misma ficha. FP16 registró 8.221 s de inferencia. INT4 registró 88.850 s y 58.109 s en dos corridas. Los pesos INT4 ocuparon 70.54 % menos espacio. Consulta los tiempos de carga y el procedimiento en [la evidencia de compresión](evidencias/08_compresion_fp16_int4.md).

@@ -54,7 +54,8 @@ def responder(consulta, inferir):
     inicio = perf_counter()
     ruta = str(inferir(PROMPT.format(consulta=json.dumps(consulta, ensure_ascii=False)))).strip()
     ms = round((perf_counter() - inicio) * 1000, 1)
-    if ruta == RUTAS[0]:
+    if ruta in (RUTAS[0], f"{RUTAS[0]}."):
+        ruta = RUTAS[0]
         respuesta = consultar_ficha()
         auditar(ruta, "ficha_consultada", ms)
         return respuesta, ms

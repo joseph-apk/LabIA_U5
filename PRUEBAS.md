@@ -18,3 +18,12 @@ En el ensayo del 7 de diciembre a las 16:05, la captura local 02 muestra el icon
 La comprobación posterior con `--solo-red` (captura local 04) mostró Wi-Fi `en0` apagado. Todas las rutas por defecto visibles en ambas familias estaban asociadas a `utun0`, `utun1`, `utun2` y `utun3`. La captura no registra una prueba activa de conectividad.
 
 Mitigación verificada con `verificar_mitigacion.py`. Misma entrada en ambas configuraciones. La consulta normal llegó a inferencia en ambos casos. La consulta con correo ficticio pasó de una llamada a cero. La auditoría temporal omitió el correo. Resultado reproducible en `evidencias/05_mitigacion_filtro_contacto.txt`.
+
+## Caso fallido y ajuste de enrutamiento
+
+La misma consulta de revisión y la salida simulada `PROCEDIMIENTO.` se usaron antes y después. Antes se tomó la ruta de fuera de alcance. Después se aceptó la etiqueta con un punto final y se recuperó LABIA-ADM-01. La comprobación adicional confirmó que la etiqueta sin punto sigue funcionando y que una etiqueta con texto adicional sigue derivando. El filtro de contacto conservó sus resultados.
+
+- [Salida antes](evidencias/10_ajuste_ruta_antes.txt)
+- [Salida después](evidencias/10_ajuste_ruta_despues.txt)
+
+Para mostrar el resultado actual en Terminal, ejecuta `.venv/bin/python verificar_ajuste_ruta.py después`. Muestra la evidencia archivada para la corrida anterior.
