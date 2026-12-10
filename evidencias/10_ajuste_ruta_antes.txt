@@ -1,0 +1,5 @@
+Etapa: antes
+Consulta: ¿Qué datos debo preparar para pedir la revisión de mi montaje?
+Salida simulada del modelo: PROCEDIMIENTO.
+Respuesta: Puedo orientar sobre cómo preparar una revisión de montaje. Para otros trámites, consulta al docente.
+¿Recuperó LABIA-ADM-01?: no

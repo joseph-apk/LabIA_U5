@@ -1,0 +1,7 @@
+OpenVINO GenAI | CPU | carga: 34.07 s
+Inferencia: 58.109 s
+LABIA-ADM-01 · Para orientar al equipo, pide la práctica, el identificador del equipo
+y una descripción breve del montaje o de la incidencia. Recomienda
+confirmar con el docente responsable el canal vigente para solicitar la
+revisión y el orden de atención. Evita pedir nombres, credenciales o
+archivos con datos personales.
