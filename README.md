@@ -55,3 +55,16 @@ La [transcripción de la instalación limpia](evidencias/06_instalacion_limpia.t
 ```bash
 shasum -a 256 -c LabIA_U5_Entrega.zip.sha256
 ```
+
+
+## Video de demostración
+
+**Video pendiente de grabación.** El enlace se publicará en esta sección cuando esté disponible.
+
+<!-- Agregar aquí el enlace al video cuando esté publicado. -->
+
+### Capturas de la demostración
+
+- Instalación limpia y verificación SHA-256 del ZIP actualizado. *(Captura pendiente)*
+- Ejecución local con OpenVINO GenAI en CPU y comparación de FP16 e INT4. *(Captura pendiente)*
+- Caso fallido antes y después del ajuste, y verificación de la política de configuración. *(Captura pendiente)*
