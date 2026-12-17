@@ -59,12 +59,22 @@ shasum -a 256 -c LabIA_U5_Entrega.zip.sha256
 
 ## Video de demostración
 
-**Video pendiente de grabación.** El enlace se publicará en esta sección cuando esté disponible.
-
-<!-- Agregar aquí el enlace al video cuando esté publicado. -->
+Grabación realizada. El enlace al video se añadirá cuando esté disponible.
 
 ### Capturas de la demostración
 
-- Instalación limpia y verificación SHA-256 del ZIP actualizado. *(Captura pendiente)*
-- Ejecución local con OpenVINO GenAI en CPU y comparación de FP16 e INT4. *(Captura pendiente)*
-- Caso fallido antes y después del ajuste, y verificación de la política de configuración. *(Captura pendiente)*
+**Instalación limpia y primera consulta.** La verificación de dependencias terminó correctamente. OpenVINO GenAI cargó el modelo en CPU en 21.24 s y completó la inferencia en 24.160 s.
+
+![Instalación limpia y consulta en CPU](evidencias/video-instalacion.png)
+
+**Red restringida.** El Wi-Fi estaba apagado y el equipo seguía mostrando rutas por defecto asociadas a interfaces `utun`.
+
+![Estado de la red con Wi-Fi apagado](evidencias/video-wifi.png)
+
+**Auditoría de la segunda consulta.** El registro muestra la ruta `PROCEDIMIENTO`, el resultado `ficha_consultada` y 25 181.1 ms de inferencia en CPU.
+
+![Registro JSON de la segunda consulta](evidencias/video-auditoria.png)
+
+**Verificación del ZIP.** La comprobación SHA-256 devolvió `LabIA_U5_Entrega.zip: OK`.
+
+![Verificación SHA-256 del ZIP de entrega](evidencias/video-checksum.png)
