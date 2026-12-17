@@ -59,7 +59,7 @@ shasum -a 256 -c LabIA_U5_Entrega.zip.sha256
 
 ## Video de demostración
 
-Grabación realizada. El enlace al video se añadirá cuando esté disponible.
+[Ver el video de demostración de LabIA U5 en Google Drive](https://drive.google.com/file/d/1I-bQ0DYoE6anLkNOJjaXCAp3yfa5QJeC/view?usp=sharing)
 
 ### Capturas de la demostración
 
